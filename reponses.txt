@@ -1,1 +1,11 @@
-réponses.txt
+1. git checkout 
+2. Le directory, staging et le répo
+3. Le marqueur merging
+4. Elle empêche un merge
+5. git stash pop "nom du fichier"
+6. git mv
+7. Sert à ignorer certains fichier pouvant être nocifs dans le répo, par exemple un fichier log ne sera pas détecté si il est dans le .gitignore
+8. git status
+9. ça permet de garder chaques modifications étapes par étapes et faciliter le fix d'erreurs
+10. git add remote origin git@github.io:pseudo-répo
+ 
