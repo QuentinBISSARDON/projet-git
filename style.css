@@ -1,1 +1,74 @@
-style
+.logo {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header {
+    background-color: #39c38c;
+    padding: 16px 24px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(243, 239, 239);
+    color: #263d35;
+    line-height: 1.5;
+}
+
+#create {
+    background-color: #39c38c;
+    color: white;
+    border: none;
+    margin-top: 5px;
+    margin-bottom: 25px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.taskBox {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #e7a919;
+    color: white;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+.tasks {
+    display: flex;
+    flex-direction: column;
+    max-width: 250px;
+    margin: 10px;
+}
+
+.del {
+    font-size: 35px;
+    background-color: #e7a919;
+    color: red;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#delAll {
+    display : flex;
+    font-size: 20px;
+    margin-top: 5px;
+    align-items: flex-end;
+    justify-content: flex-end;
+    background-color: #e71919;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
