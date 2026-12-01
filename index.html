@@ -3,11 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Tasklist</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
-    
+    <header>
+        <p class="logo">Tasklist</p>
+    </header>
+    <main>
+        <section class="tasklist">
+            <h2>Tasklist</h2>
+
+
+            <div class="tasks">
+                <label for="task">Veuillez entrer la tâche à créer</label>
+                <input type="text" id="task">
+                <button type="submit" id="create">Submit</button>
+            </div>
+            
+        </section>
+    </main>
+
+    <div class="container"></div>
+
+    <button id="delAll">Supprimer toutes les tâches</button>
 </body>
 </html>
